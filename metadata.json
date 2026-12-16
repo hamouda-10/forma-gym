@@ -1,0 +1,6 @@
+{
+  "name": "FORMA — نادي التدريب والأداء الرياضي",
+  "description": "موقع FORMA المتكامل بالعربية بخط الرقعة الاحترافي، يضم جولة سينمائية ثلاثية الأبعاد بالتمرير، استعراض الخدمات التدريبية، ومتجر باقات التدريب والاشتراكات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
